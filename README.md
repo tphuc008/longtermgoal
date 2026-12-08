@@ -1,40 +1,18 @@
-# MyPlan OS
+# My Roadmap
 
-A clean, shadcn-inspired goal and planning dashboard. Built with React, TypeScript, Vite, Radix UI, Lucide and Recharts.
+A minimal, static HTML/CSS/JavaScript personal roadmap. No packages or build step needed.
+
+## Run
+Open `index.html` in a modern browser, or serve the folder locally (e.g. `python -m http.server 8000`).
 
 ## Features
-
-- Long-term goals with measurable outcome tracking
-- Linked projects, milestones and tasks
-- Today dashboard, task Inbox and quick capture
-- Weekly planner with scheduled dates separate from due dates
-- Weekly reviews and progress analytics based on real data
-- Responsive layout, dark mode, demo workspace, import/export JSON
-
-## Run locally
-
-Requires Node.js 20.19+ or 22.12+.
-
-```bash
-npm install
-npm run dev
-```
-
-Create a production build with `npm run build`.
-
-## Persistence and privacy
-
-**This is a browser-local MVP.** Your changes are saved in the browser's `localStorage`. They do not sync between devices and are lost if site storage is cleared. Use **Export data** from Settings to back up your workspace. The starter workspace is example data; use **Start fresh** in Settings when ready. Do not store passwords or highly sensitive information.
-
-For cross-device synchronization and authentication, the next version can add Supabase with Row Level Security and an import/migration flow.
+- Month-based roadmap; automatically extends when new goals are outside the initial period.
+- Click each goal to expand its action plan. Expand/collapse all.
+- Create, edit, delete goals; choose dates, color, icon and steps.
+- Group action steps using `# Heading` in the editor. One step per line.
+- Checkboxes, progress and expanded state saved in localStorage.
 
 ## GitHub Pages
+Put `index.html` at the root of a repository. In the repository's Settings → Pages, select Deploy from a branch and choose the appropriate branch and root folder. No backend or build is required.
 
-The repository includes `.github/workflows/deploy.yml`. For a live site, first enable **Settings > Pages > Build and deployment > Source: GitHub Actions**, then manually start **Actions > Build and deploy to GitHub Pages > Run workflow**. Every push runs a production build check; Pages deployment runs on manual dispatch only. The workflow uses Vite's `/longtermgoal/` production base path. The site URL will normally be `https://tphuc008.github.io/longtermgoal/` *if GitHub Pages is enabled and permitted for this repository*. Private repository Pages availability depends on GitHub plan/settings. Repo publication and public site deployment are distinct steps.
-
-## Notes
-
-- Goal progress represents measurable outcome (`current / target`), not a task-completion score.
-- Date scheduling is distinct from due date. Weekly plans display scheduled tasks.
-- Dashboard metrics and charts use saved data rather than fabricated values.
-- No backend, AI, notification engine, or calendar sync is included in this MVP.
+Data stays in the browser and origin where it was entered. Opening a local file, using a different browser/device, or publishing to a different domain does not automatically transfer the stored data. Browser storage can be cleared. The included goals are initial sample data based on the reference roadmap; only IELTS + C2 has detailed steps.
